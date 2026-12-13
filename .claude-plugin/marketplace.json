@@ -1,0 +1,5 @@
+{
+  "name": "model-watch",
+  "owner": { "name": "18rizkyow" },
+  "plugins": [{ "name": "model-watch", "source": "./" }]
+}
